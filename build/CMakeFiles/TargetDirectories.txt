@@ -1,0 +1,4 @@
+/home/anustup/drone-fps/build/CMakeFiles/glad.dir
+/home/anustup/drone-fps/build/CMakeFiles/drone_fps.dir
+/home/anustup/drone-fps/build/CMakeFiles/edit_cache.dir
+/home/anustup/drone-fps/build/CMakeFiles/rebuild_cache.dir
